@@ -1,0 +1,82 @@
+[
+  {
+    "borrower_name": "Mr. Rajesh Chunnilal Jain",
+    "property_address": null,
+    "auction_date": "17 June 2026",
+    "auction_price": null,
+    "notice_pdf_link": "https://inventarc.com/pdf/2026/Final-Sale-Notice-Mr-Rajesh-Chunnilal-Jain-17.06.2026.pdf",
+    "property_type": "Immovable property"
+  },
+  {
+    "borrower_name": "Mr. Rajesh Chunnilal Jain",
+    "property_address": null,
+    "auction_date": "20 April 2026",
+    "auction_price": null,
+    "notice_pdf_link": "https://inventarc.com/pdf/2026/Website-Final-Sale-Notice-Mr-Rajesh-Chunnilal-Jain-20.04.2026.pdf",
+    "property_type": "Immovable property"
+  },
+  {
+    "borrower_name": "Zenith Birla (India) Limited",
+    "property_address": null,
+    "auction_date": null,
+    "auction_price": null,
+    "notice_pdf_link": "https://inventarc.com/pdf/2026/Sale-Notice-Zenith-Birla-(India)-Limited.pdf",
+    "property_type": "Assets (Assignment of Debt)"
+  },
+  {
+    "borrower_name": "Gopala Polyplast Ltd.",
+    "property_address": null,
+    "auction_date": "26 March 2016",
+    "auction_price": null,
+    "notice_pdf_link": "https://inventarc.com/pdf/2026/Sale_Notice_Website Publication_Gopala_260316.pdf",
+    "property_type": "Non Performing Asset/Stressed Account"
+  },
+  {
+    "borrower_name": "LATE BHANU BHURA CHOHAN",
+    "property_address": "Rajkot",
+    "auction_date": "10 February 2026",
+    "auction_price": null,
+    "notice_pdf_link": "https://inventarc.com/pdf/2026/Sale_Notice_Website_Publication_Bhanu_Bura_Chohan_10.02.2026.pdf",
+    "property_type": "Immovable properties"
+  },
+  {
+    "borrower_name": "Bhanu Bhura Chohan",
+    "property_address": null,
+    "auction_date": "10 February 2026",
+    "auction_price": null,
+    "notice_pdf_link": "https://inventarc.com/pdf/2026/Bid_Document_Bhanu_Bura_Chohan_Final_10.02.2026.pdf",
+    "property_type": "Immovable properties"
+  },
+  {
+    "borrower_name": "Mr. Rajesh Chunnilal Jain",
+    "property_address": null,
+    "auction_date": "05 February 2026",
+    "auction_price": null,
+    "notice_pdf_link": "https://inventarc.com/pdf/2026/Sale-Notice-Mr-Rajesh-Chunnilal-Jain-05.02.2026.pdf",
+    "property_type": "Immovable property"
+  },
+  {
+    "borrower_name": "PIRAMAL SECURED PORTFOLIO",
+    "property_address": null,
+    "auction_date": null,
+    "auction_price": null,
+    "notice_pdf_link": "https://inventarc.com/pdf/2024/sale-notice-piramal portfolio-website publication.pdf",
+    "property_type": "Immovable properties (Secured Assets)"
+  },
+  {
+    "borrower_name": "SUN ENTERPRISES - PROPRIETOR MR. MILIND AGARWAL",
+    "property_address": null,
+    "auction_date": null,
+    "auction_price": null,
+    "notice_pdf_link": "https://inventarc.com/Sale Notice-Sun Enterprises- Publication Final -SS.pdf",
+    "property_type": "Immovable property (Secured Assets)"
+  },
+  {
+    "borrower_name": "Master Construction",
+    "property_address": null,
+    "auction_date": "March 2024",
+    "auction_price": null,
+    "notice_pdf_link": "https://inventarc.com/Sale of Immovable property of Master Construction under SARFAESI_March 2024.pdf",
+    "property_type": "Immovable property"
+  }
+]

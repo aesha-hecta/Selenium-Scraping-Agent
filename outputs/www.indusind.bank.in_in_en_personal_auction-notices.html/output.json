@@ -1,0 +1,825 @@
+[
+  {
+    "borrower_name": "Lekshmi Cashews",
+    "property_address": "Kollam District, Kerala",
+    "auction_date": "31.07.2026 between 02:00 P.M to 03:00 P.M ( with auto extension of 5 minutes each)",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/Lekshmi-Cashews-Terms-and-Conditions.pdf",
+    "property_type": "Land and Building"
+  },
+  {
+    "property_address": "Ibrahimpura, Bhopal, Madhya Pradesh",
+    "auction_date": "9-Jul-2026 (11:00 AM - 12:00 PM)",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/Vardhman-Auction-Sale-Notice20260619.pdf",
+    "property_type": "Land"
+  },
+  {
+    "borrower_name": "Manish Dhanuka and Madanlal Dhanuka",
+    "property_address": "Howrah, West Bengal",
+    "auction_date": "28-07-2026 (01:30 PM till 02:30 PM)",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/E-auction-NoticeDt-18062026signedcopy.pdf",
+    "property_type": "Flat"
+  },
+  {
+    "borrower_name": "Mrs. Gyani Devi Mittal",
+    "property_address": "Howrah, West Bengal",
+    "auction_date": "28-07-2026 (11:30 AM till 12:30 PM)",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/E-auction-Notice-Dt18062026-signed.pdf",
+    "property_type": "Flats"
+  },
+  {
+    "borrower_name": "Mr. Mahendra Shaw, Mrs. Manju Devi, Mr. Niraj Shaw and Mr. Sudarshan Shaw",
+    "property_address": "Howrah, West Bengal",
+    "auction_date": "28-07-2026 (03:30 PM till 04:30 PM)",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/E-auction-Notice-Dt18062026-signed-copy.pdf",
+    "property_type": "Residential Flat"
+  },
+  {
+    "borrower_name": "Mrs Janki Gupta",
+    "property_address": "Ludhiana, Punjab",
+    "auction_date": "02.07.2026 (11.00 AM- 12.00 PM)",
+    "notice_pdf_link": [
+      "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/Second-SALE-NOTICE-Janki-Gupta.pdf",
+      "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/Terms-Conditions-SALE1.pdf"
+    ],
+    "property_type": "House"
+  },
+  {
+    "borrower_name": "Bhikhuram Jain",
+    "property_address": "Bolangir, Odisha",
+    "auction_date": "07-07-2026 (11:30 AM till 12:30 PM)",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/E-auction-Notice-Dt.-17-06-2026(signed-copy).pdf",
+    "property_type": "Land and building"
+  },
+  {
+    "borrower_name": "Mrs. Kirti Agarwal",
+    "property_address": "Hyderabad, Telangana",
+    "auction_date": "22.07.2026 between 12:00 P.M to 01:00 P.M ( with auto extension of 5 minutes each)",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/Kamal-Trading-Sale-Terms-Conditions.pdf",
+    "property_type": "Residential House"
+  },
+  {
+    "property_address": "Ahmedabad, Gujarat",
+    "auction_date": "30-Jun-2026 (11:00 AM – 12:00 PM)",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/Orange-Alloy-Auction-Notice(2).pdf",
+    "property_type": "Commercial Shop"
+  },
+  {
+    "property_address": "Kheda, Gujarat",
+    "auction_date": "06.07.2026 Lot No 1, 2 and 3 11.00 am to 12.00 pm",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/Dhanlaxmi-Plastic-Industries-Auction-Sale-Notice-and-terms-Conditions.pdf",
+    "property_type": "Commercial Shop"
+  },
+  {
+    "property_address": "Cuddapah City, Andhra Pradesh",
+    "auction_date": "23/06/2026",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/Chand-Marketing-Terms-and-conditions.pdf",
+    "property_type": "Residential/Commercial Property"
+  },
+  {
+    "borrower_name": "M/s. Arulak Multitech, Rep by its Proprietry of Mrs. Alli Lakshmanan",
+    "property_address": "Thiruvallur District, Tamil Nadu",
+    "auction_date": "09-07-2026",
+    "notice_pdf_link": [
+      "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/Kriya-Polytech-E-Auction-Sale-Notice.pdf",
+      "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/Kriya-Polytech-Terms-Conditions.pdf"
+    ],
+    "property_type": "Industrial land and Building"
+  },
+  {
+    "property_address": "Pune, Maharashtra",
+    "auction_date": "30-June-2026 (10:30 AM till 11:30 AM)",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/Auction-sale-notice-June26.pdf",
+    "property_type": "Flat"
+  },
+  {
+    "property_address": "Ernakulam District, Kerala",
+    "auction_date": "15.07.2026 between 02:00 P.M to 03:00 P.M ( with auto extension of 5 minutes each)",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/National-Steel-Company-Terms-and-Conditions.pdf",
+    "property_type": "Land and building"
+  },
+  {
+    "property_address": "Jaipur, Rajasthan",
+    "auction_date": "23 June 2026 11:00 AM To 12:00 NOON",
+    "notice_pdf_link": [
+      "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/Radharani-Exports_3rd-Auction-Notice.pdf",
+      "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/Jadoun-International_3rd-Auction-Notice.pdf",
+      "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/Terms-and-Condition_Auction_radharani-and-Jadoun.pdf"
+    ],
+    "property_type": "Plot"
+  },
+  {
+    "borrower_name": "Mr. Parveen Kumar Dadu, M/s Bax International",
+    "property_address": "Ludhiana, Punjab",
+    "auction_date": "30 June 2026",
+    "notice_pdf_link": [
+      "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/Bax-auction-notice.pdf",
+      "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/Detailed-Term-n-Condition.pdf"
+    ],
+    "property_type": "Residential property, Industrial property"
+  },
+  {
+    "property_address": "Indore, Madhya Pradesh",
+    "auction_date": "14-July-2026 (10:30 AM till 11:30 AM)",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/Auction-Sale-notice-July26.pdf",
+    "property_type": "Residential property (House)"
+  },
+  {
+    "property_address": "Ranga Reddy District, Telangana",
+    "auction_date": "23.06.2026 between 12:00 P.M to 01:00 P.M ( with auto extension of 5 minutes each)",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/Sunitha-SaleTerms-n-Conditions.pdf",
+    "property_type": "Independent House (semi-finished)"
+  },
+  {
+    "property_address": "Krishna District, Andhra Pradesh",
+    "auction_date": "23.06.2026 between 12:00 P.M to 01:00 P.M ( with auto extension of 5 minutes each)",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/Mamidi-Sale-Terms-and-Conditions.pdf",
+    "property_type": "Converted land"
+  },
+  {
+    "property_address": "Mehsana, Gujarat",
+    "auction_date": "07-July-2026 (10:30 AM – 11:30 AM)",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/Auction-sale-notice--July-26.pdf",
+    "property_type": "Commercial Shop"
+  },
+  {
+    "borrower_name": "Mr. S.A.R. Jalaludeen, S/ o Mr. Abdul Rahim",
+    "property_address": "Thiruvallur, Tamil Nadu",
+    "auction_date": "24/06/2026",
+    "notice_pdf_link": [
+      "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/aara-silks-e-auction-sale-notice.pdf",
+      "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/aara-silks-terms-and-conditions.pdf"
+    ],
+    "property_type": "Land and building"
+  },
+  {
+    "borrower_name": "K. Deepa, K. Sharmila",
+    "property_address": "Coimbatore, Tamil Nadu",
+    "auction_date": "07/07/2026 between11:00 AM to 12:00 PM",
+    "notice_pdf_link": [
+      "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/auction-notice.pdf",
+      "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/terms-and-conditions.pdf"
+    ],
+    "property_type": "Land with building"
+  },
+  {
+    "borrower_name": "Mr. R Karthikeyan S o Mr. S Rajamanickam"
+  },
+  {
+    "property_address": "Tondiarpet, Chennai 600081",
+    "auction_date": "23/06/2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/Shri-Karthick-SteelsE-Auction-Sale-Notice.pdf",
+    "property_type": "Residential Flat"
+  },
+  {
+    "property_address": "Khanpur Poorav, Gadarpur, U.S. Nagar, Uttrakhand",
+    "auction_date": "24 June 2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/Dayal-Industries_Auction-Notice.pdf",
+    "property_type": "Commercial property"
+  },
+  {
+    "property_address": "Nikol, Asarva, Ahmedabad",
+    "auction_date": "03.07.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/Auction-Notice-Aai-Shri-Plast-Industries.pdf",
+    "property_type": "Commercial Office"
+  },
+  {
+    "property_address": "Sion (E), Mumbai",
+    "auction_date": "23.06.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/Auction-Sale-Notice-Saturn.pdf",
+    "property_type": "Flat"
+  },
+  {
+    "borrower_name": "Seema Jain",
+    "property_address": "Mahavir Jain Colony, Ludhiana",
+    "auction_date": "19.06.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/Chief-Garments_Detailed-terms-Conditions.pdf",
+    "property_type": "House cum Plot"
+  },
+  {
+    "borrower_name": "Urmila Devi",
+    "property_address": "Jai Mata Market Tri Nagar, Northwest Delhi, Delhi-110035",
+    "auction_date": "17.06.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/Ganpati-Packaging_Detailed-Terms-Conditions.pdf",
+    "property_type": "Built up Property"
+  },
+  {
+    "property_address": "Talegaon Dhamdhere, Shirur, Pune",
+    "auction_date": "19 Jun",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/Auction-Sale-Notice20260529.pdf",
+    "property_type": "Flat"
+  },
+  {
+    "property_address": "Wadebolhai, Haveli, Pune",
+    "auction_date": "19 Jun",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/Auction-Sale-Notice20260529.pdf",
+    "property_type": "Flat"
+  },
+  {
+    "property_address": "Usha Nagar Extension, Indore - 452009",
+    "auction_date": "07-Jul-26",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/SALE-NOTICE-WITH-COVERING-LETTER-Laxmikant-Patidar_30-DAYS.pdf",
+    "property_type": "Flat/Unit"
+  },
+  {
+    "property_address": "Fort Mumbai 400001",
+    "auction_date": "23-Jun-26",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/SALE-NOTICE-WITHCOVERING-LETTER-AMBAY-Clearing15-DAYS.pdf",
+    "property_type": "Flat"
+  },
+  {
+    "property_address": "Goregaon (E) Mumbai-400065",
+    "auction_date": "23-Jun-26",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/SALE-NOTICE-WITHCOVERING-LETTER-AMBAY-Clearing15-DAYS.pdf",
+    "property_type": "Office"
+  },
+  {
+    "property_address": "Changispur, Ahmedabad-3 (Memnagar), Ahmedabad (GJ)",
+    "auction_date": "23-Jun-26",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/SALE-NOTICE-WITH-COVERING-LETTER-Dipak-Roadways-15-DAYS.pdf",
+    "property_type": "Office"
+  },
+  {
+    "property_address": "Dehgam, Gandhinagar",
+    "auction_date": "23-Jun-26",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/SALE-NOTICE-WITH-COVERING-LETTER-Om-Associate-Through-Its-Proprietor_15-DAYS.pdf",
+    "property_type": "Flat"
+  },
+  {
+    "borrower_name": "Mr. Baban S/o Mr. Shankarrao Amle",
+    "property_address": "Sitabuldi, Nagpur Maharashtra -440012",
+    "auction_date": "07-Jul-26",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/SALE-NOTICE-WITH-COVERING-LETTER-Life-Care-30-DAYS.pdf",
+    "property_type": "Shop"
+  },
+  {
+    "borrower_name": "BIGLEAP TECHNOLOGIES AND SOLUTIONS PRIVATE LIMITED",
+    "auction_date": "04.06.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/2nd-Auction-Notice-with-terms-and-conditions.pdf"
+  },
+  {
+    "property_address": "Dabhel, Nani Daman, Daman 396210",
+    "auction_date": "09.06.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/Supermak-Foils-Pvt-Ltd-Auction-Sale-Notice-and-Terms-Conditions.pdf",
+    "property_type": "Industrial Property"
+  },
+  {
+    "property_address": "Hingraj Industrial Estate, Dabhel, Nani Daman, Daman 396210",
+    "auction_date": "09.06.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/Supermak-Foils-Pvt-Ltd-Auction-Sale-Notice-and-Terms-Conditions.pdf",
+    "property_type": "Plant & Machinery"
+  },
+  {
+    "property_address": "Barvada Village, Morbi, Gujarat",
+    "auction_date": "9-Jun-26",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/NS-Eng-Auction-notice20260515_10534021.pdf",
+    "property_type": "Industrial Property with Land"
+  },
+  {
+    "property_address": "Jambudia, Morbi, Gujarat",
+    "auction_date": "9-Jun-26",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/NS-Eng-Auction-notice20260515_10534021.pdf",
+    "property_type": "Industrial Property with Land"
+  },
+  {
+    "property_address": "Khodiyar Park, Vajepar, Morbi, Gujarat",
+    "auction_date": "9-Jun-26",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/NS-Eng-Auction-notice20260515_10534021.pdf",
+    "property_type": "Residential Property with Land"
+  },
+  {
+    "property_address": "Virpar Village, Morbi, Gujarat",
+    "auction_date": "9-Jun-26",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/NS-Eng-Auction-notice20260515_10534021.pdf",
+    "property_type": "Residential Property (Plot of Land)"
+  },
+  {
+    "property_address": "Vajepar, Morbi, Gujarat",
+    "auction_date": "9-Jun-26",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/NS-Eng-Auction-notice20260515_10534021.pdf",
+    "property_type": "Flat"
+  },
+  {
+    "property_address": "Guduru Village, Kadapa, Kadapa District - 516001",
+    "auction_date": "05/06/2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/A1-Agencies-Terms-and-conditions1.pdf",
+    "property_type": "House"
+  },
+  {
+    "property_address": "Sriramanjaneyanagar - 2, Kadapa, Kadapa District - 516003",
+    "auction_date": "05/06/2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/A1-Agencies-Terms-and-conditions1.pdf",
+    "property_type": "Residential plot"
+  },
+  {
+    "borrower_name": "Mr. Subhash Chandra alias Subhash Chandra Vohra",
+    "property_address": "Alok Nagar, Loha Mandi, Agra",
+    "auction_date": "03.06.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/Detailed-Terms-conditions.pdf",
+    "property_type": "Residential plot"
+  },
+  {
+    "property_address": "Chikhali (Deo), Nagpur- 440026",
+    "auction_date": "09-June-2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/Auction-sale-notice-June-26.pdf",
+    "property_type": "Flat"
+  },
+  {
+    "property_address": "Lasudiya Mori, Indore (M.P)",
+    "auction_date": "10-June-2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/Auction-sale-notice3.pdf",
+    "property_type": "Diverted land"
+  },
+  {
+    "property_address": "Chanod, Pardi, Valsad",
+    "auction_date": "16-June-2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/Auction-sale-notice2.pdf",
+    "property_type": "Flat"
+  },
+  {
+    "property_address": "Chala, Vapi, Valsad",
+    "auction_date": "16-June-2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/Auction-sale-notice2.pdf",
+    "property_type": "Flat"
+  },
+  {
+    "property_address": "Chala, Vapi, Valsad",
+    "auction_date": "16-June-2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/Auction-sale-notice2.pdf",
+    "property_type": "Flat"
+  },
+  {
+    "property_address": "Ankireddypalem Village, Nallapadu, Guntur District",
+    "auction_date": "02.06.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/LVE-RSD-Sale-Notice-Terms-Conditions.pdf",
+    "property_type": "Duplex Flat"
+  },
+  {
+    "property_address": "Ankireddypalem Village, Karapa, Kakinada, E.G. Dist.",
+    "auction_date": "02.06.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/LVE-RSD-Sale-Notice-Terms-Conditions.pdf",
+    "property_type": "Vacant site"
+  },
+  {
+    "property_address": "Komaripalem, Biccavolu, East Godavari Dist., Andhra Pradesh.",
+    "auction_date": "02.06.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/LVE-RSD-Sale-Notice-Terms-Conditions.pdf",
+    "property_type": "Non-agriculture land"
+  },
+  {
+    "property_address": "Ankireddypalem area, Guntur, Nallapadu, Guntur District.",
+    "auction_date": "02.06.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/LVE-RSD-Sale-Notice-Terms-Conditions.pdf",
+    "property_type": "Property (land - 401.3/4 Sq. Yds)"
+  },
+  {
+    "property_address": "Ankireddypalem area, Guntur, Nallapadu, Guntur District.",
+    "auction_date": "02.06.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/LVE-RSD-Sale-Notice-Terms-Conditions.pdf",
+    "property_type": "Property (land - southern side 200.3/4 Sq. Yds)"
+  },
+  {
+    "property_address": "Ankireddypalem area, Guntur, Nallapadu, Guntur District.",
+    "auction_date": "02.06.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/LVE-RSD-Sale-Notice-Terms-Conditions.pdf",
+    "property_type": "Property (land - Northern side 200.3/4 Sq. Yds)"
+  },
+  {
+    "property_address": "Ankireddypalem area, Guntur, Nallapadu, Guntur District.",
+    "auction_date": "02.06.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/LVE-RSD-Sale-Notice-Terms-Conditions.pdf",
+    "property_type": "Property (site - 727 Sq. Yds in D.No.168/2)"
+  },
+  {
+    "property_address": "Ankireddypalem area, Guntur, Nallapadu, Guntur District.",
+    "auction_date": "02.06.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/LVE-RSD-Sale-Notice-Terms-Conditions.pdf",
+    "property_type": "Property (site - 1651.7 Sq. Yds in D.No.168/2)"
+  },
+  {
+    "property_address": "Ankireddypalem village, Guntur District, Nallapadu Sub District, Guntur Municipal Corporation Limits.",
+    "auction_date": "02.06.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/LVE-RSD-Sale-Notice-Terms-Conditions.pdf",
+    "property_type": "Property (site - Plot No.8, 658.1/2 Sq. Yds in D.No.168/3)"
+  },
+  {
+    "property_address": "Ankireddypalem village, Guntur District, Nallapadu Sub District, Guntur Municipal Corporation Limits.",
+    "auction_date": "02.06.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/LVE-RSD-Sale-Notice-Terms-Conditions.pdf",
+    "property_type": "Property (site - Plot Nos.6 & 7, 1312 Sq. Yds in D.No.168/3)"
+  },
+  {
+    "property_address": "Ankireddypalem Village, Guntur Municipal Corporation area, Nallapadu Sub District, Guntur District.",
+    "auction_date": "02.06.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/LVE-RSD-Sale-Notice-Terms-Conditions.pdf",
+    "property_type": "Property (site - 727 Sq. Yds in D.No.168/2)"
+  },
+  {
+    "property_address": "Nallapadu Village, Guntur Municipal Corporation area, Nallapadu Sub District, Guntur District.",
+    "auction_date": "02.06.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/LVE-RSD-Sale-Notice-Terms-Conditions.pdf",
+    "property_type": "Site (southern side 150 Sq. Yds)"
+  },
+  {
+    "property_address": "Nallapadu Village, Guntur Municipal Corporation area, Nallapadu Sub District, Guntur District.",
+    "auction_date": "02.06.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/LVE-RSD-Sale-Notice-Terms-Conditions.pdf",
+    "property_type": "Site (between North-south side 150 Sq. Yds)"
+  },
+  {
+    "property_address": "Nallapadu Village, Guntur Municipal Corporation area, Nallapadu Sub District, Guntur District.",
+    "auction_date": "02.06.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/LVE-RSD-Sale-Notice-Terms-Conditions.pdf",
+    "property_type": "Site (Northern side 150 Sq. Yds)"
+  },
+  {
+    "property_address": "Ankireddypalem Sivaru, Ankireddypalem Village, Nallapadu Sub District, Guntur District.",
+    "auction_date": "02.06.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/LVE-RSD-Sale-Notice-Terms-Conditions.pdf",
+    "property_type": "Property (land - 822 Sq. Yds in D.No.260/B)"
+  },
+  {
+    "property_address": "Ankireddypalem Sivaru, Ankireddypalem Village, Nallapadu Sub District, Guntur District.",
+    "auction_date": "02.06.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/LVE-RSD-Sale-Notice-Terms-Conditions.pdf",
+    "property_type": "Property (land - 548 Sq. Yds in D.No.260/B)"
+  },
+  {
+    "property_address": "Ankireddypalem Sivaru, Ankireddypalem Village, Nallapadu Sub District, Guntur District.",
+    "auction_date": "02.06.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/LVE-RSD-Sale-Notice-Terms-Conditions.pdf",
+    "property_type": "Property (land - 283 Sq. Yds in D.No.260/B)"
+  },
+  {
+    "property_address": "Ankireddypalem Sivaru, Ankireddypalem Village, Nallapadu Sub District, Guntur District.",
+    "auction_date": "02.06.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/LVE-RSD-Sale-Notice-Terms-Conditions.pdf",
+    "property_type": "Property (land - 274 Sq. Yds in D.No.260/B)"
+  },
+  {
+    "property_address": "Ankireddypalem Village, Guntur Municipal Corporation area, Nallapadu Sub District, Guntur District.",
+    "auction_date": "02.06.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/LVE-RSD-Sale-Notice-Terms-Conditions.pdf",
+    "property_type": "Site with Chilly Mill, Sheeted Godown (1527.3/9 Sq. Yds)"
+  },
+  {
+    "property_address": "Ankireddypalem Village, Lalupuram Grama Panchayat area, Nallapadu Sub District, Guntur District.",
+    "auction_date": "02.06.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/LVE-RSD-Sale-Notice-Terms-Conditions.pdf",
+    "property_type": "Land (Ac.0.47cents)"
+  },
+  {
+    "property_address": "Ankireddypalem village, Guntur Municipal Corporation area, Nallapadu Sub District, Guntur District.",
+    "auction_date": "02.06.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/LVE-RSD-Sale-Notice-Terms-Conditions.pdf",
+    "property_type": "Vacate site (1511 Sq. Yds)"
+  },
+  {
+    "property_address": "Chilli's Mansion, Ankireddypalem, Guntur District.",
+    "auction_date": "02.06.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/LVE-RSD-Sale-Notice-Terms-Conditions.pdf",
+    "property_type": "Flat"
+  },
+  {
+    "property_address": "Lalpuram Grama Panchath area, Ankireddypalem village, Nallapadu Sub District, Guntur District.",
+    "auction_date": "02.06.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/LVE-RSD-Sale-Notice-Terms-Conditions.pdf",
+    "property_type": "R.C.C Daba House"
+  },
+  {
+    "property_address": "LAKSHMI VALLABHA HEIGHTS, Ankireddypalem, Guntur District.",
+    "auction_date": "02.06.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/LVE-RSD-Sale-Notice-Terms-Conditions.pdf",
+    "property_type": "Semi-finished Flat"
+  },
+  {
+    "property_address": "Alkapuri, Vadodara",
+    "auction_date": "02.06.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/SCI-International-Securities-Ltd-Terms-and-Conditions.pdf",
+    "property_type": "Commercial Shop"
+  },
+  {
+    "borrower_name": "Mrs. Meghana Vedprakash Tibrewala & Mrs. Sonali Manish",
+    "property_address": "Shalimar, Nashik City, Maharashtra",
+    "auction_date": "09-Jun-26",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/Sale-notice_total-fashion.pdf",
+    "property_type": "Rooms"
+  },
+  {
+    "borrower_name": "Mr. Manish Raghunath Tibrewala & Mr. Vedprakash Raghunath Tibrewala",
+    "property_address": "Shalimar, Nashik City, Maharashtra",
+    "auction_date": "09-Jun-26",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/Sale-notice_total-fashion.pdf",
+    "property_type": "Stores"
+  },
+  {
+    "borrower_name": "Mr. Vedprakash Raghunath Tibrewala",
+    "property_address": "Shalimar, Nashik City, Maharashtra",
+    "auction_date": "09-Jun-26",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/Sale-notice_total-fashion.pdf",
+    "property_type": "Shop"
+  },
+  {
+    "borrower_name": "Mr. Manish Raghunath Tibrewala",
+    "property_address": "Shalimar, Nashik City, Maharashtra",
+    "auction_date": "09-Jun-26",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/Sale-notice_total-fashion.pdf",
+    "property_type": "Shop"
+  },
+  {
+    "borrower_name": "SONAL ALIAS LATA SURESH DOSHI",
+    "property_address": "Aradhana 6 Tirupatinagar, Rajkot 360005",
+    "auction_date": "09-Jun-26",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/Sale-notice_Parth-Furniture-And-Interior.pdf",
+    "property_type": "Land"
+  },
+  {
+    "property_address": "Annapurna Complex, Sir Siremal Bafna Marg, Indore 452001",
+    "auction_date": "29/05/2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/shradha-sale-notice.pdf",
+    "property_type": "Unit"
+  },
+  {
+    "property_address": "Annapurna Complex, Sir Siremal Bafna Marg, Indore 452001",
+    "auction_date": "29/05/2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/shradha-sale-notice.pdf",
+    "property_type": "Unit"
+  },
+  {
+    "property_address": "Annapurna Complex, Sir Siremal Bafna Marg, Indore 452001",
+    "auction_date": "29/05/2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/shradha-sale-notice.pdf",
+    "property_type": "Unit"
+  },
+  {
+    "property_address": "Annapurna Complex, Sir Siremal Bafna Marg, Indore 452001",
+    "auction_date": "29/05/2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/shradha-sale-notice.pdf",
+    "property_type": "Unit"
+  },
+  {
+    "property_address": "Annapurna Complex, Sir Siremal Bafna Marg, Indore 452001",
+    "auction_date": "29/05/2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/shradha-sale-notice.pdf",
+    "property_type": "Unit"
+  },
+  {
+    "property_address": "Mirchi Bazar, Jodhpur, Rajasthan",
+    "auction_date": "29/05/2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/kashi-ram-sale-notice.pdf",
+    "property_type": "Property"
+  },
+  {
+    "borrower_name": "Mr. Brijesh Harshadbhai Shah and Mr. Hardikkumar Harshadbhai Shah",
+    "property_address": "Pal, Surat",
+    "auction_date": "16/06/2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/vrusbh-sale-notice.pdf",
+    "property_type": "Flat"
+  },
+  {
+    "property_address": "Hadapsar, Haveli, Pune- 411028",
+    "auction_date": "26-May-2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/Auction-sale-notice-May-26.pdf",
+    "property_type": "Flat"
+  },
+  {
+    "borrower_name": "M/s. Bigleap Technologies & Solutions Pvt Ltd.",
+    "property_address": "Sarojini Devi Road, Secunderabad",
+    "auction_date": "15.06.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/Bigleap-Sale-Terms-and-Conditions.pdf",
+    "property_type": "Commercial Office"
+  },
+  {
+    "property_address": "Komaripalem Village, Biccavolu, East Godavari District",
+    "auction_date": "15/05/2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/Terms-and-Conditions-Balaram2.pdf",
+    "property_type": "Land and building"
+  },
+  {
+    "property_address": "Nadkuduru, Karapa, Kakinada, E.G. Dist.",
+    "auction_date": "15/05/2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/Terms-and-Conditions-Balaram2.pdf",
+    "property_type": "Vacant site"
+  },
+  {
+    "property_address": "Komaripalem, Biccavolu, East Godavari Dist., Andhra Pradesh.",
+    "auction_date": "15/05/2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/Terms-and-Conditions-Balaram2.pdf",
+    "property_type": "Non-agriculture land"
+  },
+  {
+    "property_address": "Narol, Maninagar, Ahmedabad",
+    "auction_date": "21-May-2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/orange-alloy-auction-notice.pdf",
+    "property_type": "Commercial Shop"
+  },
+  {
+    "borrower_name": "Geethakumari Amma C",
+    "property_address": "Thiruvananthapuram",
+    "auction_date": "19.05.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/Auction-notice.pdf"
+  },
+  {
+    "borrower_name": "M/s. Arulak Multitech, Rep by its Proprietry of Mrs. Alli Lakshmanan",
+    "property_address": "Industrial Estate, Thirumazhisai, Sriperumbudur Taluk, South Chennai",
+    "auction_date": "26-05-2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/kriya-polytrech-E-Auction-Sale-Notice.pdf",
+    "property_type": "Industrial Shed and Land"
+  },
+  {
+    "borrower_name": "Vinod Kumar Gaur",
+    "property_address": "Chopasani Scheme, Jodhpur, Rajasthan",
+    "auction_date": "22.05.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/Detailed-Terms-and-conditions_Janta-Enterprises.pdf",
+    "property_type": "House"
+  },
+  {
+    "property_address": "Dhakoli, Zirakpur, S.A.S Nagar (Mohali)",
+    "auction_date": "12.05.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/Detailed-Terms-andConditions-GSEnterprises.pdf",
+    "property_type": "Flat"
+  },
+  {
+    "property_address": "Maderna Colony, Jodhpur, Rajasthan",
+    "auction_date": "12.05.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/DetailedTerms-andConditions-Divyanshi-Enterprises.pdf",
+    "property_type": "House"
+  },
+  {
+    "borrower_name": "Mr. Nirmal Kumar Bhutra",
+    "property_address": "Veer Durgadas Nagar, Pali, Rajasthan",
+    "auction_date": "04/05/2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/Bed-Sheet-Auction-Notice.pdf",
+    "property_type": "House/Land"
+  },
+  {
+    "borrower_name": "KAJALKALPESHBHAI GALORIYA",
+    "property_address": "Hemsagar Apartment, LaxmiWadi, Rajkot- 360001",
+    "auction_date": "23/04/2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/II-Auction_Kajal-Kalpesh-Galoriya.pdf",
+    "property_type": "Flat"
+  },
+  {
+    "property_address": "Sion (E), Mumbai",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/Auction-Sale-Notice-Sattvam-India.pdf",
+    "property_type": "Flat"
+  },
+  {
+    "borrower_name": "M/s. Bigleap Technologies & Solutions Pvt Ltd.",
+    "property_address": "Sarojini Devi Road, Secunderabad",
+    "auction_date": "15.06.2026",
+    "notice_pdf_link": "https://www.indusind.com/content/dam/indusind-corporate/Other/auction/Bigleap-Sale-Terms-and-Conditions.pdf",
+    "property_type": "Commercial Office"
+  },
+  {
+    "property_address": "Lasudiya Mori, Indore (M.P)",
+    "auction_date": "30-Jan-2026 (10:30 AM - 11:30 AM)",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/auction-sale-notice-Jan26.pdf",
+    "property_type": "Land"
+  },
+  {
+    "property_address": "Maderna Colony, Jodhpur, Rajasthan",
+    "auction_date": "11.02.2026 from 11:00 AM to 12:00 noon",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/Detailed-tnc-Divyanshi-Enterprises.pdf",
+    "property_type": "House"
+  },
+  {
+    "property_address": "Chanod, Pardi, Valsad",
+    "auction_date": "28-Jan-2026 (10:30 AM - 11:30 AM)",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/Auction-sale-notice-Jan26.pdf",
+    "property_type": "Flat"
+  },
+  {
+    "property_address": "Chala, Vapi, Valsad",
+    "auction_date": "28-Jan-2026 (12:00 PM- 01:00 PM)",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/Auction-sale-notice-Jan26.pdf",
+    "property_type": "Flat"
+  },
+  {
+    "property_address": "Chala, Vapi, Valsad",
+    "auction_date": "28-Jan-2026 (02:00 PM- 03:00 PM)",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/Auction-sale-notice-Jan26.pdf",
+    "property_type": "Flat"
+  },
+  {
+    "borrower_name": "Mr. Parveen Kumar Dadu",
+    "property_address": "Green field, Model Gram, Ludhiana, Punjab",
+    "auction_date": "30 January 2026",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/Intimation-of-Auction-Sale-Notice-Bax-International.pdf",
+    "property_type": "Residential property"
+  },
+  {
+    "borrower_name": "M/s Bax International",
+    "property_address": "Village Chhandaran, Sahnewal, Ludhiana, Punjab",
+    "auction_date": "30 January 2026",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/Intimation-of-Auction-Sale-Notice-Bax-International.pdf",
+    "property_type": "Industrial property"
+  },
+  {
+    "borrower_name": "Mr. Parmod Kumar and Mrs. Nandini Sharma",
+    "property_address": "Industrial Area, R.K. Road, Ludhiana",
+    "auction_date": "29.01.2026 from 11 AM to 12:00 Noon",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/Detailed-Terms-and-Conditions_Shiva-Traders.pdf",
+    "property_type": "Industrial Property"
+  },
+  {
+    "property_address": "New genres Apartment, Village Dhakoli, Zirakpur, S.A.S Nagar (Mohali)",
+    "auction_date": "21.01.2026 from 01:00 PM to 02:00 PM",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/G-S-Enterprises-Detailed-Terms-and-Conditions.pdf",
+    "property_type": "Flat"
+  },
+  {
+    "property_address": "Guntur Village, Guntur Municipal Corporation, Guntur District",
+    "auction_date": "09/02/2026 from 10.00 am to 11.00 am",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/sale-notice-publication-Laxmi-Venkateshwara.pdf",
+    "property_type": "Vacant site"
+  },
+  {
+    "borrower_name": "Urmila Devi",
+    "property_address": "Jai Mata Market Tri Nagar, Northwest Delhi, Delhi-110035",
+    "auction_date": "21.01.2026 from 11:00 AM to 12:00 Noon",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/Ganpati-packaging-Detailed-Terms-and-Conditions.pdf",
+    "property_type": "Built up Property"
+  },
+  {
+    "borrower_name": "Seema Jain",
+    "property_address": "Mahavir Jain Colony, Village Taraf Saidan, Ludhiana",
+    "auction_date": "21.01.2026 from 2:00 PM to 3:00 PM",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/Chief-Garments-Detailed-Terms-and-Conditions.pdf",
+    "property_type": "House cum Plot"
+  },
+  {
+    "borrower_name": "Mr. Subhash Chandra alias Subhash Chandra Vohra",
+    "property_address": "Gadhi Bhadauriya, Alok Nagar, Agra",
+    "auction_date": "22.01.2026 from 11 AM to 12:00 Noon",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/Oplos-Detailed-Terms-and-Conditions.pdf",
+    "property_type": "Residential plot"
+  },
+  {
+    "property_address": "Shop/Unit No.39, CSC-9, Sector 16, Rohini, Delhi",
+    "auction_date": "21.01.2026 from 12 Noon to 1:00 PM",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/Vexicare_Detailed-Terms-and-Conditions.pdf",
+    "property_type": "Shop/Unit"
+  },
+  {
+    "borrower_name": "Mr. Nirmal Kumar Bhutra",
+    "property_address": "Veer Durgadas Nagar Green Park, Pali, Rajasthan",
+    "auction_date": "02/02/2026 11:00 A.M - 12:00 P.M",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/WEBSITE-30-DAYS-SALE-NOTICE-1ST-BED-SHEET-DRT-ORDER.pdf",
+    "property_type": "Plot, House"
+  },
+  {
+    "property_address": "Ganesh Nagar, Main Niwaroo Road, Jhotwara, Jaipur",
+    "auction_date": "20 January 2026 (For prop. No-1- 11:00 AM To 12:00 NOON)",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/Intimation-of-Auction-Sale-Notice_Jadoun.pdf",
+    "property_type": "Plot"
+  },
+  {
+    "property_address": "Jaideep Vihar-A, Khoda Ganesh Road, Madanganj, Kishangarh, Ajmer",
+    "auction_date": "20 January 2026 (For prop. No-2- 12:15 PM To 01:15 PM)",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/Intimation-of-Auction-Sale-Notice_Jadoun.pdf",
+    "property_type": "Plot"
+  },
+  {
+    "property_address": "Jaideep Vihar-C, Khoda Ganesh Road, Madanganj, Kishangarh, Ajmer",
+    "auction_date": "20 January 2026 (For prop. No-3- 01:30 PM To 02:30 PM)",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/Intimation-of-Auction-Sale-Notice_Jadoun.pdf",
+    "property_type": "Plot"
+  },
+  {
+    "property_address": "Jaideep Vihar-C, Khoda Ganesh Road, Madanganj, Kishangarh, Ajmer",
+    "auction_date": "20 January 2026 (For prop. No-4- 02:45 PM To 03:45 PM)",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/Intimation-of-Auction-Sale-Notice_Jadoun.pdf",
+    "property_type": "Plot"
+  },
+  {
+    "property_address": "Chinagantyada Village, Gajuwaka Municipality, Visakhapatnam District",
+    "auction_date": "12/01/2026 from 10.00 am to 11.00 am",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/C-Star_Terms-and-Conditions.pdf",
+    "property_type": "Site"
+  },
+  {
+    "property_address": "Chinnachowk Village, Kadapa Municipal Corporation, Kadapa District",
+    "auction_date": "12/01/2026 from 10.00 am to 11.00 am",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/Terms-and-Conditions-Shaik-Dada-Saheb2.pdf",
+    "property_type": "Plots"
+  },
+  {
+    "property_address": "Bandlamitta Street, Kadapa Municipality and Town, Kadapa District",
+    "auction_date": "12/01/2026 from 12.00 pm to 01.00 pm",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/Terms-and-Conditions-Shaik-Dada-Saheb2.pdf",
+    "property_type": "Property"
+  },
+  {
+    "borrower_name": "Mr. S.A.R. Jalaludeen",
+    "property_address": "Veeranan. Street, Thiruvallur Village, Thiruvallur Taluk and District",
+    "auction_date": "09/01/2026",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/2nd-Auction-Notice.pdf",
+    "property_type": "Land and building"
+  },
+  {
+    "property_address": "Swaminarayan Business Park, Mouje Narol, Maninagar, Ahmedabad",
+    "auction_date": "28-01-2026 (11:00 AM-12:00 PM)",
+    "notice_pdf_link": "https://www.indusind.bank.in/content/dam/indusind-corporate/Other/auction/Auction-sale-notice20251219.pdf",
+    "property_type": "Commercial Shop"
+  }
+]
